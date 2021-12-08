@@ -9,15 +9,15 @@
 |AKM|0.3.0|VIKTORWOOD|
 |AKM Custom|0.3.0|VIKTORWOOD|
 |AUG|0.2.0|JamesTheMaker|
-|AWM|upcoming|VIKTORWOOD|
+|AWM|0.4.0|VIKTORWOOD|
 |Banshee|0.2.0|ThatAvocado_Boi|
-|Desert Eagle|upcoming|VIKTORWOOD|
+|Desert Eagle|0.4.0|VIKTORWOOD|
 |FN2000|0.2.0|ThatAvocado_Boi|
 |G11|0.2.0|ThatAvocado_Boi|
 |Glock-18|0.3.0|VIKTORWOOD|
 |M4A1-S|0.3.0|VIKTORWOOD|
 |M4A4|0.3.0|VIKTORWOOD|
-|MAC-10|upcoming|VIKTORWOOD|
+|MAC-10|0.4.0|VIKTORWOOD|
 |Mammoth|0.2.0|ThatAvocado_Boi|
 |MAT-49|0.2.0|SirSpark1313|
 |Ots-03|0.2.0|ThatAvocado_Boi|
