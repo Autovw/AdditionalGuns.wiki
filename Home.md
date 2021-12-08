@@ -7,10 +7,7 @@ Welcome to the **Additional Guns** wiki!
 Additional Guns is an addon for the Gun Mod created by MrCrayfish. This mod adds new guns created by the community. \
 New guns will be added over time, as well as new features.
 
-### 🔨 How To Contribute
-* How To Contribute new Guns
-* How To Contribute new Attachments
-* How To Contribute new Sounds
+Select pages in the sidebar!
 
 ### 📥 Updates & Downloads
 This mod will be updated with new content over time so ensure you keep updated! \
