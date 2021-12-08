@@ -1,3 +1,9 @@
+## Special features
+* Assets created by the community!
+* A client-side config option to disable the enchantment glint on guns.
+* Workbench recipes for every Gun/Attachment/Bullet.
+* Custom sounds *[Work In Progress, not fully implemented yet]*
+
 ## Content
 
 ### Guns
